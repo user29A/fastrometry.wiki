@@ -4,5 +4,5 @@ fastrometry.........
 
 ## Function Options
 
-### scale
+### -scale
 This is the 
