@@ -24,7 +24,7 @@ The approximate right-ascension of the field center of the image. This can be su
 
 The approximate declination of the field center of the image. This can be supplied in either declination sexagesimal format, degree.decimal format, or as the keyword in the FITS file which contains the relevant value in either declination sexagesimal or degree.decimal format.
 
-## Optional Settings
+### Optional Settings
 
 ### -scalebnds
 
