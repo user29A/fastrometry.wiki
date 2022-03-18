@@ -1,6 +1,6 @@
-## Function Call
+## Function Calls
 
-fastrometry.........
+### fastrometry
 
 ## Function Options
 
