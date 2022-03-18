@@ -32,7 +32,11 @@ This is the "plus or minus" range of the field scale, in the same units as the f
 
 ### -npts
 
-The number of points to use in both the catalogue and image source extraction. Suggest 25 for good wavelength correspondence between the catalogue and image; 50 for poor correspondence; 100 for very poor; 200 for a hope and a prayer and you might crash your system...but it still works often. 50 is the default when not supplied.
+The number of brightest sources to use in both the catalogue and image source extraction. Suggest 25 for good wavelength correspondence between the catalogue and image; 50 for poor correspondence; 100 for very poor; 200 for a hope and a prayer and you might crash your system...but it still works often. 50 is the default when not supplied.
+
+### -nptspse
+
+This overrides 'npts' for the point source extractor and specifies the number of sources to attempt to extract from the image. This is useful if the image is known to have fewer possible sources in it than what the catalogue may have for the region. 'npts' will still be used for the brightest sources catalogue extraction and if not specified then remains at its default of 50. If 'nptspse' is greater than 'npts' it will revert to 'npts'.
 
 ### -pixsat
 
