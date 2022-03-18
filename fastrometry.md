@@ -10,7 +10,7 @@ Function options can be set with the call
 
 fastrometryopts -opts list...............
 
-## Mandatory Settings
+### Mandatory Settings
 
 ### -scale
 
