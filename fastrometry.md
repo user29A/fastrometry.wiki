@@ -2,9 +2,9 @@
 
 ### fastrometry
 
-## Function Options
-
 ### fastrometryopts
+
+## Function Options
 
 Function options can be set with the call
 
