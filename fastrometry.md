@@ -10,29 +10,49 @@ Function options can be set with the call
 
 fastrometryopts -opts list...............
 
-## madatory
+## Mandatory Settings
 
 ### -scale
 
 This is the approximate field scale, in arcseconds per pixel. If no "scalebnds" are supplied then a +-5% range bound is assumed.
 
-### -scalebnds
-
-This is the "plus or minus" range of the field scale, in the same units as the field scale of arcseconds per pixel. Zero is a valid option, if the scale is known precisely.
-
-### -npts
-
-The number of points to use in both the catalogue and source extraction. Suggest 25 for good wavelength correspondence between the catalogue and image; 50 for poor correspondence; 100 for very poor; 200 for a hope and a prayer and you might crash your system...but it still works often.
-
 ### -RA
 
-The approximate right-ascension of the field center of the image.
+The approximate right-ascension of the field center of the image. This can be supplied in either right-ascension sexagesimal format, degree.decimal format, or as the keyword in the FITS file which contains the relevant value in either right-ascension sexagesimal or degree.decimal format.
 
 ### -DEC
 
-The approximate declination of the field center of the image.
+The approximate declination of the field center of the image. This can be supplied in either declination sexagesimal format, degree.decimal format, or as the keyword in the FITS file which contains the relevant value in either declination sexagesimal or degree.decimal format.
 
+## Optional Settings
 
+### -scalebnds
+
+This is the "plus or minus" range of the field scale, in the same units as the field scale of arcseconds per pixel. Zero is a valid option if the scale is known precisely, and overrides the +-5% assumption default.
+
+### -npts
+
+The number of points to use in both the catalogue and image source extraction. Suggest 25 for good wavelength correspondence between the catalogue and image; 50 for poor correspondence; 100 for very poor; 200 for a hope and a prayer and you might crash your system...but it still works often. 50 is the default when not supplied.
+
+### -pixsat
+
+This is important and very helpful to use if the image is known to have saturated pixels. One can inform the point source extractor the threshold above which sources will be expected to be saturated and form island-plateaus instead of ~Gaussian peaks. For example, a pixel well may saturate at an ADU value of ~50,000, although it might have a 16-bit ADC which would saturate at 65,536 pixel value. In this case a 'pixsat' should be specified as, say, 45,000.
+
+### -kernelrad
+
+This is the radius of the centroiding kernel used in the point-source extractor. Default, and minimum, is 2, which means that +-2 pixels about a source peak will be used for centroiding the source, i.e., a 5x5 pixel array centered on the source peak is centroided. If the sources are over-sampled then the user might like to set a larger radius such that the kernel samples the complete PSF. The default of 2 assumes that the image source PSFs are critically-sampled.
+
+### -sourcesep
+
+This sets the minimum separation allowed between sources the image, in unit pixels. Default is 25. If it is less than the centroid kernel radius, it is made equal to the centroid kernel radius.
+
+### -doparallel
+
+The default is true, and runs the WCS solver with parallelism utilizing all available logical cores of the system CPU to search for matching patterns of sources between the catalogue and image sources. If set to false then the solver runs serially on a single logical core. 
+
+### -doparallelgpu
+
+If true it overrides 'doparallel', and utilizes the GPU resource of the user's system. If set to true but a GPU wasn't actually available, it then sets itself to false and parallelism is performed on the CPU per default, unless 'doparallel' was specifically set to false in which case it runs serially on a single logical core.
 
 
 
