@@ -12,11 +12,11 @@ https://github.com/user29A/CCDLAB
 
 ## Theory
 
-The world coordinate system for the FITS standard is solved in intermediate coordinate space, where spherical sky coordinates are transformed into a planar coordinate grid such that the planar image coordinate might then be scaled, rotated, and shifted through a transformation matrix relative to some reference point of the sky coordinate. 
+The world coordinate system for the FITS standard is solved in intermediate coordinate space, where spherical sky coordinates are transformed into a planar coordinate grid such that the planar image coordinates might then be scaled, rotated, and shifted through a transformation matrix relative to some reference point. 
 
-The coefficients of the transformation matrix are what determine the scale, rotation, and reference point in the image, and thus these are what need to be solved for in a least-squares solution between the intermediate sky coordinates and the image coordinates. **The problem is**, one first requires a set of corresponding coordinates from a catalogue in sky coordinates and coordinates from the image, for the least squares to then function upon; but, how do we know which catalogue coordinates correspond to which images coordinates before the world coordinate solution is solved?!
+The coefficients of the transformation matrix are what determine the scale, rotation, and reference point in the image, and thus these are what need to be solved for in a least-squares solution between the intermediate sky coordinates and the image coordinates. **The problem is**, one first requires a set of corresponding coordinates from a catalogue in sky coordinates and coordinates from the image, for the least squares to then function upon, but, how do we know which catalogue coordinates correspond to which images coordinates before the world coordinate solution is solved?!
 
-To solve that problem, we look for things which are invariant to rotation, scale, and shifting, between the intermediate sky coordinates and the image coordinates.
+To solve that problem, we look for things which are invariant to rotation, scale, and shifting, between the intermediate sky coordinates and the image coordinates. By searching for matching patterns under such conditions, one may then determine which coordinates from a sky catalogue must match to which coordinates from the image sources, and then perform the WCS least-squares solution.
 
 
 
