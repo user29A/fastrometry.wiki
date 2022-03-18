@@ -56,7 +56,7 @@ The default is true, and runs the WCS solver with parallelism utilizing all avai
 
 ### -doparallelgpu
 
-If true it overrides 'doparallel', and utilizes the GPU resource of the user's system. If set to true but a GPU wasn't actually available, it then sets itself to false and parallelism is performed on the CPU per default, unless 'doparallel' was specifically set to false in which case it runs serially on a single logical core.
+If true it overrides 'doparallel', and utilizes the GPU resource of the user's system. If set to true but a GPU wasn't actually available, it then sets itself to false and parallelism is performed on the CPU per default, unless 'doparallel' was specifically set to false in which case it runs serially on a single logical CPU core.
 
 ### -clearopts
 
