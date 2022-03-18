@@ -4,9 +4,11 @@ fastrometry.........
 
 ## Function Options
 
-Function options can be set with the call:
+### fastrometryopts
 
-fastrometryopts -...............
+Function options can be set with the call
+
+fastrometryopts -opts list...............
 
 ### -scale
 
