@@ -40,7 +40,7 @@ This overrides 'npts' for the point source extractor and specifies the number of
 
 ### -pixsat
 
-This is important and very helpful to use if the image is known to have saturated pixels. One can inform the point source extractor the threshold above which sources will be expected to be saturated and form island-plateaus instead of ~Gaussian peaks. For example, a pixel well may saturate at an ADU value of ~50,000, although it might have a 16-bit ADC which would saturate at 65,536 pixel value. In this case a 'pixsat' should be specified as, say, 45,000.
+This is important and very helpful to use if the image is known to have saturated pixels. One can inform the point source extractor the threshold above which sources will be expected to be saturated and form island-plateaus instead of ~Gaussian peaks. For example, a pixel well may saturate at an ADU value of ~50,000, although it might have a 16-bit ADC which would saturate at 65,536 pixel value. In this case a 'pixsat' should be specified as, say, 45,000. Default is ZERO, which means it will be ignored. Any value above zero will be considered as saturation, so be careful.
 
 ### -kernelrad
 
