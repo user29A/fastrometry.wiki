@@ -4,7 +4,7 @@
 
 ### fastrometryopts
 
-## Function Options
+## Fastrometry Options
 
 Function options can be set with the call
 
@@ -16,11 +16,11 @@ fastrometryopts -opts list...............
 
 This is the approximate field scale, in arcseconds per pixel. If no "scalebnds" are supplied then a +-5% range bound is assumed.
 
-### -RA
+### -ra
 
 The approximate right-ascension of the field center of the image. This can be supplied in either right-ascension sexagesimal format, degree.decimal format, or as the keyword in the FITS file which contains the relevant value in either right-ascension sexagesimal or degree.decimal format.
 
-### -DEC
+### -dec
 
 The approximate declination of the field center of the image. This can be supplied in either declination sexagesimal format, degree.decimal format, or as the keyword in the FITS file which contains the relevant value in either declination sexagesimal or degree.decimal format.
 
@@ -61,5 +61,13 @@ If true it overrides 'doparallel', and utilizes the GPU resource of the user's s
 ### -clearopts
 
 Default is true, which specifies that all options should be cleared (or set to default) after 'fastrometry' is called. If set to false then the options will be persistent between functions calls, system reboots, etc.
+
+### -save
+
+Save the options settings as a file to disk to recall later. Useful if frequently processing different telescopic fields.
+
+### -load
+
+Load an options settings configuration. Useful when frequently processing the same telescopic field.
 
 
