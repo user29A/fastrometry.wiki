@@ -1,4 +1,4 @@
-## Function Calls
+## Functions
 
 ### fastrometry
 
