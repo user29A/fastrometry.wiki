@@ -28,7 +28,9 @@ This is the "plus or minus" range of the field scale, in the same units as the f
 
 ### -catalogue
 
-This specifies the catalogue to query for sources in the given nominal image field. The default is Gaia DR3, in its 'g' band. To specify other filter bands, see the -filter option setting. Other catalogues which can be queried are - TBD.
+This specifies the catalogue to query for sources in the given nominal image field. The default is Gaia DR3, in its 'g' band. To specify other filter bands, see the -filter option setting. Possible catalogues options are:
+
+'GaiaDR3'
 
 ### -filter 
 
