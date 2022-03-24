@@ -2,15 +2,7 @@
 
 ### fastrometry
 
-### fastrometryopts
-
-## Fastrometry Options
-
-Function options can be set with the call
-
-fastrometryopts -opts list...............
-
-### Mandatory Settings
+### Mandatory Arguments
 
 ### -scale
 
@@ -23,6 +15,14 @@ The approximate right-ascension of the field center of the image. This can be su
 ### -dec
 
 The approximate declination of the field center of the image. This can be supplied in either declination sexagesimal format, degree.decimal format, or as the keyword in the FITS file which contains the relevant value in either declination sexagesimal or degree.decimal format.
+
+### fastrometryopts
+
+## Fastrometry Options
+
+Function options can be set with the call
+
+fastrometryopts -opts list...............
 
 ### Optional Settings
 
