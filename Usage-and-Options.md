@@ -26,6 +26,16 @@ fastrometryopts -opts list...............
 
 This is the "plus or minus" range of the field scale, in the same units as the field scale of arcseconds per pixel. Zero is a valid option if the scale is known precisely, and overrides the +-5% assumption default.
 
+### -catalogue
+
+This specifies the catalogue to query for sources in the given nominal image field. The default is Gaia DR3, in its 'g' band. To specify other filter bands, see the -filter option setting. Other catalogues which can be queried are - TBD.
+
+### -filter 
+
+This specifies the filter to use from a given catalogue. Default catalogue and filter are Gaia DR3 in 'g' band. If a specified filter isn't found in a given catalogue (specified or default), an error is thrown. Valid filters for given catalogues are as follows:
+
+Gaia DR3: 'bp' (blue), 'g' (green), 'rp' (red)
+
 ### -npts
 
 The number of brightest sources to use in both the catalogue and image source extraction. Suggest 25 for good wavelength correspondence between the catalogue and image; 50 for poor correspondence; 100 for very poor; 200 for a hope and a prayer and you might crash your system...but it still works often. 50 is the default when not supplied.
