@@ -22,8 +22,6 @@ Function options can be set with the call
 
 fastrometryopts -opts list...............
 
-### Optional Settings
-
 ### -scalebnds
 
 This is the "plus or minus" range of the field scale, in the same units as the field scale of arcseconds per pixel. Zero is a valid option if the scale is known precisely, and overrides the +-5% assumption default.
