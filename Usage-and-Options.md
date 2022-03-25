@@ -26,6 +26,14 @@ fastrometryopts -opts list...............
 
 This is the "plus or minus" range of the field scale, in the same units as the field scale of arcseconds per pixel. Zero is a valid option if the scale is known precisely, and overrides the +-5% assumption default.
 
+### -rotation 
+
+Use this to provide an initial estimate of the image field rotation relative to sky coordinates, between +- 180 degrees. Units in degrees. Zero degrees corresponds to the CAST convention, as does positive angle measure, and negative angle is opposite rotation to that. When supplied, the solver assumes +-10 degrees range bounds, otherwise the default is 0 degrees +-180 degrees. To set the rotation bounds, use -rotationbnds.
+
+### -rotationbnds
+
+This is the "plus or minus" range bound of the rotation estimate. Zero is a legitimate value if the rotation is known precisely. If passed without setting -rotation, the rotation will be assumed to be zero, and -rotationbnds will be the +- bound around 0 degrees. Units in degrees.
+
 ### -catalogue
 
 This specifies the catalogue to query for sources in the given nominal image field. The default is Gaia DR3, in its 'g' band. To specify other filter bands, see the -filter option setting. Possible catalogues options are:
