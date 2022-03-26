@@ -36,7 +36,7 @@ This is the "plus or minus" range bound of the rotation estimate. Zero is a legi
 
 ### -fieldradius
 
-The field radius is nominally calculated from the supplied image dimensions and the nominal field scale. But if the user wishes to specify a radius, then use this option. Note that this is the radius for either circle or a square, where for a square radius means half of a side length.
+The field radius is nominally calculated from the supplied image dimensions and the nominal field scale. But if the user wishes to specify a radius, then use this option. Note that this is the radius for either circle or a square, where for a square radius means half of a side length. Units in degrees.
 
 ### -fieldshape
 
