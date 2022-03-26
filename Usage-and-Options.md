@@ -34,6 +34,14 @@ Use this to provide an initial estimate of the image field rotation relative to 
 
 This is the "plus or minus" range bound of the rotation estimate. Zero is a legitimate value if the rotation is known precisely. If passed without setting -rotation, the rotation will be assumed to be zero, and -rotationbnds will be the +- bound around 0 degrees. Units in degrees.
 
+### -fieldradius
+
+The field radius is nominally calculated from the supplied image dimensions and the nominal field scale. But if the user wishes to specify a radius, then use this option. Note that this is the radius for either circle or a square, where for a square radius means half of a side length.
+
+### -fieldshape
+
+Default is square, but a circle may be optionally specified.
+
 ### -catalogue
 
 This specifies the catalogue to query for sources in the given nominal image field. The default is Gaia DR3, in its 'g' band. To specify other filter bands, see the -filter option setting. Possible catalogues options are:
