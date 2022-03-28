@@ -56,15 +56,15 @@ Gaia DR3: 'bp' (blue), 'g' (green), 'rp' (red)
 
 ### -npts
 
-The number of brightest sources to use in both the catalogue and image source extraction. Suggest 25 for good wavelength correspondence between the catalogue and image; 50 for poor correspondence; 100 for very poor; 200 for a hope and a prayer and you might crash your system...but it still works often. 50 is the default when not supplied.
+The number of sources to use in both the catalogue and image source extraction. Suggest 25 for good wavelength correspondence between the catalogue and image; 50 for poor correspondence; 100 for very poor; 200 for a hope and a prayer and you might crash your system...but it still works often. 50 is the default when not supplied.
 
 ### -nptspse
 
-This overrides 'npts' for the point source extractor and specifies the number of sources to attempt to extract from the image. This is useful if the image is known to have fewer possible sources in it than what the catalogue may have for the region. 'npts' will still be used for the brightest sources catalogue extraction and if not specified then remains at its default of 50. If 'nptspse' is greater than 'npts' it will revert to 'npts'.
+This overrides 'npts' for the point source extractor and specifies the number of sources to attempt to extract from the image. This is useful if the image is known to have significant fewer possible sources in it than what the catalogue may have for the region. 'npts' will still be used for the brightest sources catalogue extraction and if not specified then remains at its default of 50. If 'nptspse' is greater than 'npts' it will revert to 'npts'.
 
 ### -pixsat
 
-This is important and very helpful to use if the image is known to have saturated pixels. One can inform the point source extractor the threshold above which sources will be expected to be saturated and form island-plateaus instead of ~Gaussian peaks. For example, a pixel well may saturate at an ADU value of ~50,000, although it might have a 16-bit ADC which would saturate at 65,536 pixel value. In this case a 'pixsat' should be specified as, say, 45,000. Default is ZERO, which means it will be ignored. Any value above zero will be considered as saturation, so be careful.
+This is important and very helpful to use if the image is known to have saturated pixels. One can inform the point source extractor the threshold above which sources will be expected to be saturated and form island-plateaus instead of ~Gaussian peaks. For example, a pixel-well may saturate at an ADU value of ~50,000, although it might have a 16-bit ADC which would saturate at 65,536 pixel value. In this case a 'pixsat' should be specified as, say, 45,000, just below the ADU well-depth. Default is ZERO, which means it will be ignored. Any value above zero will be considered as saturation, so be careful.
 
 ### -kernelrad
 
