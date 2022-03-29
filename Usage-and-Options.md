@@ -74,6 +74,10 @@ This is the radius of the centroiding kernel used in the point-source extractor.
 
 This sets the minimum separation allowed between sources the image, in unit pixels. Default is 25. If it is less than the centroid kernel radius, it is made equal to the centroid kernel radius.
 
+### -vertextol
+
+Default 0.25 degrees. This sets the vertex tolerance within which two vertices of a triangle must match in angle to another triangle in order to be considered a potential pattern-match between the image source coordinates and catalogue source coordinates. Not much testing has been done on this option and 0.25 has always been used. A smaller tolerance will be less forgiving to distortion but would offer faster searching and fewer false-positives, whereas a larger tolerance will be more forgiving to distortion at the expense of slower searching and a higher rate of false-positives. 
+
 ### -doparallel
 
 The default is true, and runs the WCS solver with parallelism utilizing all available logical cores of the system CPU to search for matching patterns of sources between the catalogue and image sources. If set to false then the solver runs serially on a single logical core. 
