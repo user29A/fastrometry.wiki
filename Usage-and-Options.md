@@ -2,7 +2,7 @@
 
 ### Mandatory Arguments
 
-## -filename
+### -filename
 
 This is the full file path + name of a FITS image file to solve the WCS solution for.
 
