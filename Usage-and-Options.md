@@ -32,11 +32,11 @@ This is the "plus or minus" range of the field scale, in the same units as the f
 
 ### -rotation 
 
-Use this to provide an initial estimate of the image field rotation relative to sky coordinates, between +- 180 degrees. Units in degrees. Zero degrees corresponds to the CAST convention, as does positive angle measure, and negative angle is opposite rotation to that. When supplied, the solver assumes +-10 degrees range bounds, otherwise the default is 0 degrees +-180 degrees. To set the rotation bounds, use -rotationbnds. Specifying rotation increases solve speed.
+Use this to provide an initial estimate of the image field rotation relative to sky coordinates, between +- 180 degrees. Units in degrees. Zero degrees corresponds to the CAST convention, as does positive angle measure, and negative angle is opposite rotation to that. If not supplied then the solver automatically estimates the rotation and also its upper and lower estimate bounds; the auto-estimator mitigates the need for the user to provide a rotation estimate, but the user may still do so.
 
 ### -rotationbnds
 
-This is the "plus or minus" range bound of the rotation estimate. Zero is a legitimate value if the rotation is known precisely. If passed without setting -rotation, the rotation will be assumed to be zero, and -rotationbnds will be the +- bound around 0 degrees. Units in degrees. The smaller the range, the faster the solve speed.
+This is the "plus or minus" range bound of the rotation estimate. Zero is a legitimate value if the rotation is known precisely. If passed without setting -rotation, the rotation will be assumed to be zero, and -rotationbnds will be the +- bound around 0 degrees. Units in degrees. The smaller the range, the faster the solve speed. If not supplied then the solver automatically estimates the rotation and also its upper and lower estimate bounds; the auto-estimator mitigates the need for the user to provide a rotation estimate, but the user may still do so.
 
 ### -fieldradius
 
@@ -56,7 +56,7 @@ This specifies the catalogue to query for sources in the given nominal image fie
 
 This specifies the filter to use from a given catalogue. Default catalogue and filter are Gaia DR3 in 'g' band. If a specified filter isn't found in a given catalogue (specified or default), an error is thrown. Valid filters for given catalogues are as follows:
 
-Gaia DR3: 'bp' (blue), 'g' (green), 'rp' (red)
+GaiaDR3: 'bp' (blue), 'g' (green), 'rp' (red)
 
 ### -npts
 
@@ -65,6 +65,10 @@ The number of sources to use in both the catalogue and image source extraction. 
 ### -nptspse
 
 This overrides 'npts' for the point source extractor and specifies the number of sources to attempt to extract from the image. This is useful if the image is known to have significant fewer possible sources in it than what the catalogue may have for the region. 'npts' will still be used for the brightest sources catalogue extraction and if not specified then remains at its default of 50. If 'nptspse' is greater than 'npts' it will revert to 'npts'.
+
+### -nrefinepts
+
+This is the number of points to use for automatic refinement of the initial solution based on npts; npts must be a relatively smaller value (see comment on npts) given the (n-choose-3)^2 nature of the solver, but the initial solution may be easily refined with a much larger number of points. Default is 500; maximum is 1000; minimum is npts.
 
 ### -pixsat
 
