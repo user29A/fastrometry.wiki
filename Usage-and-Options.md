@@ -1,10 +1,10 @@
-## fastrometry(filename, scale, ra, dec)
+## fastrometry -filename "string value" -scale 'double value' -ra "string or double" -dec "string or double"
 
 ### Mandatory Arguments
 
 ### -filename
 
-This is the full file path + name of a FITS image file to solve the WCS solution for.
+This is the full file path + name of a FITS image file to solve the world coordinate solution for.
 
 ### -scale
 
@@ -21,10 +21,6 @@ The approximate declination of the field center of the image. This can be suppli
 ## fastrometryopts
 
 ### Fastrometry Options
-
-Function options can be set with the call
-
-fastrometryopts -opts list...............
 
 ### -scalebnds
 
