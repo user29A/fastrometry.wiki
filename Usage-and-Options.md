@@ -22,15 +22,15 @@ The approximate declination of the field center of the image. This can be suppli
 
 ### -scalebnds
 
-This is the "plus or minus" range of the field scale, in the same units as the field scale of arcseconds per pixel. Zero is a valid option if the scale is known precisely, and overrides the +-5% assumption default, and will increase solve speed.
+This is the "plus or minus" range of the field scale, in percent value of the 'scale' estimate. Zero is a valid option if the scale is known precisely, and overrides the +-5% assumption default, and will increase solve speed. The lower bound becomes (scale/(1 + scalebnds)) and the upper bound becomes (scale*(1 + scalebnds)).
 
 ### -rotation 
 
-Use this to provide an initial estimate of the image field rotation relative to sky coordinates, between +- 180 degrees. Units in degrees. Zero degrees corresponds to the CAST convention, as does positive angle measure, and negative angle is opposite rotation to that. If not supplied then the solver automatically estimates the rotation and also its upper and lower estimate bounds; the auto-estimator mitigates the need for the user to provide a rotation estimate, but the user may still do so.
+Use this to provide an initial estimate of the image field rotation relative to sky coordinates, between +- 180 degrees. Units in degrees. Zero degrees corresponds to the CAST convention, as does positive angle measure, and negative angle is opposite rotation to that. If not supplied then the solver automatically estimates the rotation and also its upper and lower bounds. Can be supplied with rotation bounds via -rotationbnds, and this can increase solve speed.
 
 ### -rotationbnds
 
-This is the "plus or minus" range bound of the rotation estimate. Zero is a legitimate value if the rotation is known precisely. If passed without setting -rotation, the rotation will be assumed to be zero, and -rotationbnds will be the +- bound around 0 degrees. Units in degrees. The smaller the range, the faster the solve speed. If not supplied then the solver automatically estimates the rotation and also its upper and lower estimate bounds; the auto-estimator mitigates the need for the user to provide a rotation estimate, but the user may still do so.
+This is the "plus or minus" range bound of the rotation estimate. Zero is a legitimate value if the rotation is known precisely. If passed without setting -rotation, the rotation will be assumed to be zero, and -rotationbnds will be the +- bound around 0 degrees. Units in degrees. The smaller the range, the faster the solve speed.
 
 ### -fieldradius
 
@@ -38,11 +38,11 @@ The field radius is nominally calculated from the supplied image dimensions, usi
 
 ### -fieldshape
 
-Default is square, but a circle may be optionally specified.
+Default is "circle", but "square" may be optionally specified.
 
 ### -catalogue
 
-This specifies the catalogue to query for sources in the given nominal image field. The default is Gaia DR3, in its 'g' band. To specify other filter bands, see the -filter option setting. Possible catalogues options are:
+This specifies the catalogue to query for sources in the given nominal image field. The default is Gaia DR3, in its 'g' band. To specify other filter bands, see the -filter option setting. Possible catalogues options are (currently):
 
 'GaiaDR3'
 
@@ -56,13 +56,9 @@ GaiaDR3: 'bp' (blue), 'g' (green), 'rp' (red)
 
 The number of sources to use in both the catalogue and image source extraction. Suggest 25 for good wavelength correspondence between the catalogue and image; 50 for poor correspondence; 100 for very poor; 200 for a hope and a prayer and you might crash your system...but it still works often. 50 is the default when not supplied.
 
-### -nptspse
-
-This overrides 'npts' for the point source extractor and specifies the number of sources to attempt to extract from the image. This is useful if the image is known to have significant fewer possible sources in it than what the catalogue may have for the region. 'npts' will still be used for the brightest sources catalogue extraction and if not specified then remains at its default of 50. If 'nptspse' is greater than 'npts' it will revert to 'npts'.
-
 ### -nrefinepts
 
-This is the number of points to use for automatic refinement of the initial solution based on npts; npts must be a relatively smaller value (see comment on npts) given the (n-choose-3)^2 nature of the solver, but the initial solution may be easily refined with a much larger number of points. Default is 500; maximum is 1000; minimum is npts.
+This is the number of points to use for automatic refinement of the initial solution based on npts; npts must be a relatively smaller value (see comment on npts) given the (n-choose-3)^2 nature of the solver, but the initial solution may be easily refined with a much larger number of points. Default is 500; minimum is npts.
 
 ### -pixsat
 
@@ -88,17 +84,9 @@ This specifies the number of points which must match between the point source li
 
 Same as above but as a percentage of point sources available. Default is 25%.
 
-### -doparallel
+### -doparallel (not currently available with Python implementation...CCDLAB performs solver in parallel)
 
 The default is true, and runs the WCS solver with parallelism utilizing all available logical cores of the system CPU to search for matching patterns of sources between the catalogue and image sources. If set to false then the solver runs serially on a single logical core. 
-
-### -doparallelgpu
-
-If true it overrides 'doparallel', and utilizes the GPU resource of the user's system. If set to true but a GPU wasn't actually available, it then sets itself to false and parallelism is performed on the CPU per default, unless 'doparallel' was specifically set to false in which case it runs serially on a single logical CPU core.
-
-### -clearopts
-
-Default is true, which specifies that all options should be cleared (or set to default) after 'fastrometry' is called. If set to false then the options will be persistent between functions calls, system reboots, etc.
 
 ### -save
 
