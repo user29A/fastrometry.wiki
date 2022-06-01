@@ -1,4 +1,4 @@
-# fastrometry -filename "string value" -scale 'double value' -ra "string or double" -dec "string or double"
+#### fastrometry -filename "string value" -scale 'double value' -ra "string or double" -dec "string or double"
 
 ## Mandatory Arguments
 
