@@ -34,7 +34,7 @@ This is the "plus or minus" range bound of the rotation estimate. Zero is a legi
 
 ### -fieldradius
 
-The field radius is nominally calculated from the supplied image dimensions, using the larger of the NAXIS1, NAXIS2 keywords if they are not equal, and the nominal field scale. If the user wishes to specify a radius, for example if there is significant image padding, then use this option. Note that this is the radius for a circle. Units in degrees.
+The field radius is nominally calculated from the supplied image dimensions, using the larger of the NAXIS1, NAXIS2 keywords if they are not equal, and the nominal field scale. If the user wishes to specify a radius, for example if there is significant image padding, then use this option. Note that this is the radius for a circle. Units in arcminutes.
 
 ### -fieldquery
 
