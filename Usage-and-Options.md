@@ -8,7 +8,7 @@ This is the full file path + name of a FITS image file to solve the world coordi
 
 ### -scale
 
-This is the approximate field scale, in arcseconds per pixel. If no "scalebnds" are supplied then a +-5% range bound is assumed.
+This is the approximate field scale, in arcseconds per pixel. If no "scalebnds" are supplied then a +-5% range bound is assumed. Identical with the WCS CDELT keyword.
 
 ### -ra
 
