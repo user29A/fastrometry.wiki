@@ -4,7 +4,7 @@
 
 ### -filename
 
-This is the full file path + name of a FITS image file to solve the world coordinate solution for.
+This is the full file path + name of a FITS image file to solve the world coordinate solution for. Optionally it may be only a folder path, in which case the folder will be scanned for all FITS files (*.fits extension name), which will then be processed as a batch. Lastly, it can be a text file listing FITS filenames to process in batch.
 
 ### -scale
 
@@ -88,11 +88,11 @@ Same as above but as a percentage of point sources available. Default is 25%.
 
 The default is true, and runs the WCS solver with parallelism utilizing all available logical cores of the system CPU to search for matching patterns of sources between the catalogue and image sources. If set to false then the solver runs serially on a single logical core. 
 
-### -save
+### --save
 
 Save the options settings as a file to disk to recall later. Useful if frequently processing different telescopic fields.
 
-### -load
+### --load
 
 Load an options settings configuration. Useful when frequently processing the same telescopic field.
 
