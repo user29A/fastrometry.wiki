@@ -4,7 +4,7 @@
 
 ### -filename
 
-This is the full file path + name of a FITS image file to solve the world coordinate solution for. Optionally it may be only a folder path, in which case the folder will be scanned for all FITS files (*.fits extension name), which will then be processed as a batch. Lastly, it can be a text file listing FITS filenames to process in batch.
+This is the full file path + name of a FITS image file to solve the world coordinate solution for. Optionally it may be only a folder path, in which case the folder will be scanned for all FITS files (*.fits, *.fit, *.fts), which will then be processed as a batch. Lastly, it can be a text file listing FITS filenames to process in batch.
 
 ### -scale
 
