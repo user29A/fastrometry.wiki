@@ -98,7 +98,7 @@ Load an options settings configuration. Useful when frequently processing the sa
 
 ### --verbose
 
-Intended for normal (non-debugging) use. Sets the verbosity level of console messages. If not present, this option defaults to 0, or minimal output. If provided without a value, it assumes a value of 1, or moderate verbosity. Set to 2 for maximum verbosity.
+Intended for normal (non-debugging) use. Sets the verbosity level of console messages. If not present, this option defaults to 1, or normal output. Set to 0 for a silent run. Set to 2 for higher verbosity.
 
 ### --debug
 
