@@ -90,7 +90,8 @@ The default is true, and runs the WCS solver with parallelism utilizing all avai
 
 ### --save
 
-Save the options settings as a file to disk to recall later. Useful if frequently processing different telescopic fields, allowing quick input of WCS solver settings. Saves all settings EXCEPT for filename, ra, dec, pmepoch, so that different images but taken from the same telescope can be processed at their unique individual characteristics.
+Save the options settings as a file to disk to recall later. User supplies an ID, for example: '--save UVIT'
+Useful if frequently processing different telescopic fields, allowing quick input of WCS solver settings. Saves all settings EXCEPT for filename, ra, dec, pmepoch, so that different images but taken from the same telescope can be processed at their unique individual characteristics.
 
 ### --load
 
