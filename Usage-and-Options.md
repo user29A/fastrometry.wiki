@@ -32,9 +32,9 @@ Use this to provide an initial estimate of the image field rotation relative to 
 
 This is the "plus or minus" range bound of the rotation estimate. Zero is a legitimate value if the rotation is known precisely. If passed without setting -rotation, the rotation will be assumed to be zero, and -rotationbnds will be the +- bound around 0 degrees. Units in degrees. The smaller the range, the faster the solve speed.
 
-### -fieldradius
+### -buffer
 
-The field radius is nominally calculated from the supplied image dimensions, using the larger of the NAXIS1, NAXIS2 keywords if they are not equal, and the nominal field scale. If the user wishes to specify a radius, for example if there is significant image padding, then use this option. Note that this is the radius for a circle. Units in arcminutes.
+A tolerance buffer surrounding the nominal field to expand the search query into. Units in arcminutes. This field can be negative, if one wishes to mitigate image padding in the query.
 
 ### -fieldshape
 
