@@ -36,9 +36,9 @@ This is the "plus or minus" range bound of the rotation estimate. Zero is a legi
 
 The field radius is nominally calculated from the supplied image dimensions, using the larger of the NAXIS1, NAXIS2 keywords if they are not equal, and the nominal field scale. If the user wishes to specify a radius, for example if there is significant image padding, then use this option. Note that this is the radius for a circle. Units in arcminutes.
 
-### -fieldquery
+### -fieldshape
 
-Options are "inside" or "outside", with default "inside". The only meaningful catalogue query via astroquery or gaiaquery is a circle query, since typically the WCS will not yet exist in order to calculate the corners of a square image to issue a POLYGON query, and there may be arbitrary image rotation, etc. Thus, an "inside" query requests catalogue sources given a circle with tangents intersecting the sides of a square image, whereas an "outside" query requests sources given a circle with tangents intersecting the corners of a square image. The square image in either case is given by the larger of the NAXIS1/2 keywords. A circular aperture with no image padding will be correspondent with the "inside" query, whereas a square image may have sources in the corners which the catalogue query would not retrieve in this case. An "outside" query for a circular image will retrieve catalogue sources from a larger radius (sqrt(2) times larger) than the image circle, whereas for a square image the retrieval will fill the entire image; in both cases there will be extraneous catalogue sources, either at distances larger than the nominal field radius, or outside of the edges of the square. If the option -fieldradius is specified, then this option will be ignored (default to "inside") even if it is supplied, because we assume that the user must know the radius which they wish to query. 
+Shape of field to query: "rectangle" (default) or "circle". Circle may only be used if pixwidth and pixheight are equal. Rectangle query uses a polygon query with corners defined by an ad-hoc WCS given the supplied field parameters, whereas circle uses a radius.
 
 ### -catalogue
 
@@ -90,7 +90,7 @@ The default is true, and runs the WCS solver with parallelism utilizing all avai
 
 ### --save
 
-Save the options settings as a file to disk to recall later. Useful if frequently processing different telescopic fields.
+Save the options settings as a file to disk to recall later. Useful if frequently processing different telescopic fields, allowing quick input of WCS solver settings. Saves all settings EXCEPT for filename, ra, dec, pmepoch, so that different images but taken from the same telescope can be processed at their unique individual characteristics.
 
 ### --load
 
