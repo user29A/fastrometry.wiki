@@ -96,11 +96,11 @@ Save the options settings as a file to disk to recall later. Useful if frequentl
 
 Load an options settings configuration. Useful when frequently processing the same telescopic field.
 
-### --verbose
+### --verbosity
 
-Intended for normal (non-debugging) use. Sets the verbosity level of console messages. If not present, this option defaults to 1, or normal output. Set to 0 for a silent run. Set to 2 for higher verbosity.
+Sets the verbosity level of console messages. A value of 1 represents normal verbosity and is the default. Set to 0 for a silent run, or 2 for higher verbosity.
 
 ### --debug
 
-Enters debug mode. Steps through the program, pausing at intervals to print diagnostic and debugging info to the console and display various plots and images. If not present, this option defaults to 0, or non-debug mode. If provided without a value, it assumes a value of 1, or normal debug mode. For the maximum amount of diagnostic info, set debug to 2. In both cases a debug report will be created and saved to the current working directory.  --verbose is automatically set to maximum.
+Enters debug mode. Steps through the program, pausing at intervals to print diagnostic and debugging info to the console and display various plots and images. A debug report will be created and saved in the current working directory. --verbosity is automatically set to 2.
 
