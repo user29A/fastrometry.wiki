@@ -28,5 +28,5 @@ The following list should help the user where they find that they cannot get a f
 
 4. **Saturation**: If the image has 
 
-![](https://climateofsophistry.files.wordpress.com/2022/06/figure-1.jpg)
+![testtest](https://climateofsophistry.files.wordpress.com/2022/06/figure-1.jpg)
 
