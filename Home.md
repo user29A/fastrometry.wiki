@@ -18,13 +18,15 @@ To solve that problem, we look for patterns which are invariant to rotation, shi
 
 ## Troubleshooting 
 
-1.  There is no WCS solver which could ever be created for the situation where the source coordinates in an image have no correspondence to source coordinates in a catalogue. How could such a situation arise? By wavelength differential between your image and whatever detector created the catalogue. Different wavelengths see different objects on the sky. If the wavelengths are close then they should see the same objects, otherwise with even moderate wavelength differential the sky can appear completely different. How can a WCS be solved when image sources have nothing to do with catalogue coordinates required to solve the WCS against?
+The following list should help the user where they find that they cannot get a fast solution:
 
-2. Related to the above, the region of the catalogue extracted must actually correspond to where in the sky the telescope was pointing.
+1.  **Wavelengths**: There is no WCS solver which could ever be created for the situation where the source coordinates in an image have no correspondence to source coordinates in a catalogue. How could such a situation arise? By wavelength differential between your image and whatever detector created the catalogue. Different wavelengths see different objects on the sky. If the wavelengths are close then they should see the same objects, otherwise with even moderate wavelength differential the sky can appear completely different. How can a WCS be solved when image sources have nothing to do with catalogue coordinates required to solve the WCS against?
 
-3. Don't forget to provide the correct scale estimate for the image...it can be easy to provide the wrong scale for a new image when you're used to working with a given detector system.
+2. **Pointing**: Related to the above, the region of the catalogue extracted must actually correspond to where in the sky the telescope was pointing.
 
-4. 
+3. **Scale**: Don't forget to provide the correct scale estimate for the image...it can be easy to provide the wrong scale for a new image when you're used to working with a given detector system.
+
+4. **Saturation**:
 
 
 
