@@ -26,7 +26,7 @@ The following list should help the user where they find that they cannot get a f
 
 3. **Scale**: Don't forget to provide the correct scale estimate for the image...it can be easy to provide the wrong scale for a new image when you're used to working with a given detector system.
 
-4. **Saturation**: It is very typical for CCD/CMOS images to suffer from saturation as a result of over-exposure of the bright sources in a region. If many sources in the image are saturated, then their profiles become island plateaus as opposed to ~Gaussian peaks. Saturation then messes with with the point source extraction algorithm can cause a failure to find a solution, unless you let the solver know about it before hand. You should know at what ADU level your image saturates. For example, a 16-bit ADU will have a maximum value of 65,535, but the pixel wells may physically saturate at 50,000; therefore specifying the option -pixsat at about 45,000 would help.
+4. **Saturation**: It is very typical for CCD/CMOS images to suffer from saturation as a result of over-exposure of the bright sources in a region. If many sources in the image are saturated, then their profiles become island plateaus as opposed to ~Gaussian peaks. Saturation then messes with with the point source extraction algorithm can cause a failure to find a solution, unless you let the solver know about it before hand. You should know at what ADU level your image saturates. For example, a 16-bit ADU will have a maximum value of 65,535, but the pixel-wells may physically saturate at 50,000; therefore specifying the option -pixsat at about 45,000 would help and can make the difference between finding a solution, or not.
 
 ![](https://climateofsophistry.files.wordpress.com/2022/06/figure-1.jpg)
 
