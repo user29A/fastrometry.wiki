@@ -26,7 +26,7 @@ The following list should help the user where they find that they cannot get a f
 
 3. **Scale**: Don't forget to provide the correct scale estimate for the image...it can be easy to provide the wrong scale for a new image when you're used to working with a given detector system.
 
-4. **Saturation**:
+4. **Saturation**: If the image has 
 
-
+![](https://climateofsophistry.files.wordpress.com/2022/06/figure-1.jpg)
 
