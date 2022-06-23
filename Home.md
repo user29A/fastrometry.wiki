@@ -5,7 +5,7 @@ The fastrometry solver is based upon the trigonometric algorithm as described he
 
 https://iopscience.iop.org/article/10.1088/1538-3873/ab7ee8
 
-It is also implemented in the Windows FITS image processor and viewer here:
+The algorithm is also originally implemented with parallelism enabled in the Windows FITS image processor and viewer here:
 
 https://github.com/user29A/CCDLAB
 
