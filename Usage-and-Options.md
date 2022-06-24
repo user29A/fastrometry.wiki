@@ -1,3 +1,13 @@
+fastrometry -filename value -scale value -ra value -dec value
+
+Inside a script, you would import:
+
+from fastrometry import findWCS
+
+and call findWCS(...)
+
+
+
 #### fastrometry -filename "string value" -scale 'double value' -ra "string" or 'double' value -dec "string" or 'double' value
 
 ## Mandatory Arguments
