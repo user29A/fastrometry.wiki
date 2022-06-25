@@ -1,4 +1,6 @@
-fastrometry -filename value -scale value -ra value -dec value
+fastrometry filename -ra value -dec value -scale value
+
+where filename is a positional parameter.
 
 Inside a script, you would import:
 
@@ -8,7 +10,7 @@ and call findWCS(...)
 
 ## Mandatory Arguments
 
-### -filename
+### filename
 
 This is the file name of a FITS image file to solve the world coordinate solution for.
 
