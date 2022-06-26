@@ -31,3 +31,5 @@ The following list should help the user where they find that they cannot get a f
 ![](https://climateofsophistry.files.wordpress.com/2022/06/figure-1.jpg)
 
 5 **Rotation**: Was this option provided? Is it wrong?
+
+6 **Souces**: Are there any sources visible in your image? How many?
