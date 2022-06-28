@@ -12,7 +12,7 @@ and call findWCS(...)
 
 ### filename
 
-This is the file name of a FITS image file to solve the world coordinate solution for.
+The FITS image file to solve the world coordinate solution for.
 
 ### -scale
 
