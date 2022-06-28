@@ -107,7 +107,7 @@ Useful if frequently processing different telescopic fields, allowing quick inpu
 
 ### --load
 
-Load an options settings configuration. Useful when frequently processing the same telescopic field.
+User supplies an ID that matches that of a previously-saved configuration file. Loads an options settings configuration, which is useful when frequently processing the same telescopic field.
 
 ### --verbosity
 
