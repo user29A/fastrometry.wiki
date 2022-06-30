@@ -20,11 +20,11 @@ This is the approximate field scale, in arcseconds per pixel. If no "scalebnds" 
 
 ### -ra
 
-The approximate right-ascension of the field center of the image. This can be supplied in either right-ascension sexagesimal format, degree.decimal format, or as the keyword in the FITS file which contains the relevant value in either right-ascension sexagesimal or degree.decimal format.
+The approximate right-ascension of the field center of the image. This can be supplied in either right-ascension sexagesimal format, degree.decimal format, or as the keyword in the FITS file which contains the relevant value in either right-ascension sexagesimal or degree.decimal format. If in sexagesimal format, must be passed as a string (surrounded with quotes).
 
 ### -dec
 
-The approximate declination of the field center of the image. This can be supplied in either declination sexagesimal format, degree.decimal format, or as the keyword in the FITS file which contains the relevant value in either declination sexagesimal or degree.decimal format. WARNING: If supplied in sexigesimal format, negative declinations must be preceded with a space (or else the argument parser assumes a new option).
+The approximate declination of the field center of the image. This can be supplied in either declination sexagesimal format, degree.decimal format, or as the keyword in the FITS file which contains the relevant value in either declination sexagesimal or degree.decimal format. WARNING: If supplied in sexigesimal format, negative declinations must be preceded with a space (or else the argument parser assumes a new option). If in sexagesimal format, must be passed as a string (surrounded with quotes).
 
 ## Fastrometry Options
 
