@@ -96,10 +96,6 @@ Same as above but as a percentage of point sources available. Default is 25%.
 
 If this option is provided, fastrometry will write an additional csv file beside the FITS image file which provides diagnostic information about the WCS solution. The PSE centroids, their sky coordinate values via the WCS solution, the corresponding sky coordinates from the catalogue, and then the differentials, are written to the csv diagnostic file.
 
-### -doparallel (not currently available with Python implementation...CCDLAB performs solver in parallel)
-
-The default is true, and runs the WCS solver with parallelism utilizing all available logical cores of the system CPU to search for matching patterns of sources between the catalogue and image sources. If set to false then the solver runs serially on a single logical core. 
-
 ### --save
 
 Save the options settings as a file to disk to recall later. User supplies an ID, for example: '--save UVIT'
