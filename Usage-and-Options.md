@@ -96,7 +96,7 @@ Same as above but as a percentage of point sources available. Default is 25%.
 
 If this option is provided, fastrometry will write an additional csv file beside the FITS image file which provides diagnostic information about the WCS solution. The PSE centroids, their sky coordinate values via the WCS solution, the corresponding sky coordinates from the catalogue, and then the differentials, are written to the csv diagnostic file.
 
-### -overwrite 
+### --overwrite 
 
 When set, will update the header WCS keywords of the existing supplied FITS file name and overwrite the file with the new header and existing image extension, instead of writing a new file with an instance number appendage.
 
