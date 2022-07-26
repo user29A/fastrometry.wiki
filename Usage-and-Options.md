@@ -98,7 +98,7 @@ If this option is provided, fastrometry will write an additional csv file beside
 
 ### --overwrite 
 
-When set, will update the header WCS keywords of the existing supplied FITS file name and overwrite the file with the new header and existing image extension, instead of writing a new file with an instance number appendage.
+When set, will update the header WCS keywords of the existing supplied FITS file name and overwrite the file with the new header and existing primary image, instead of writing a new file with an instance number appendage.
 
 ### --save
 
